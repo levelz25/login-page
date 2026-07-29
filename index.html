@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--the meta-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--the title-->
+        <title>Login Page</title>
+
+        <!--the style-->
+        <style>
+            /*the box*/
+            .box{
+                border: 1px solid black;
+                width: 500px;
+                height: 500px;
+                margin: auto;
+                background-color: lightgray;
+                margin-top: 40px;
+            }
+            /*the heading*/
+            h1{
+                text-align: center;
+            }
+
+            /*the label*/
+            .me{
+                margin-left: 80px;
+                padding-top: 30px;
+
+            }
+            /*forget password*/
+            .you{
+                
+                margin-left: 350px;
+                margin-top: 40px;
+                color: blue;
+            }
+            /*submit*/
+            button{
+                margin-left: 100px;
+                
+            }
+
+
+        </style>
+    </head>
+
+    <!--the body-->
+    <body>
+        
+<div class="box">
+    <h1>Login Page</h1>
+
+    <form action="#">
+
+        <!--full name-->
+        <div class="me">
+        <label for="fname">Full Name</label>
+        <br>
+        <input type="text" id="fname" name="fname" size="30" autofocus required>
+        </div>
+
+        <!--the email-->
+        <div class="me">
+
+         <label for="email">Email</label>
+         <br>
+         <input type="email" name="email" id="email" size="30" required>
+
+        </div>
+
+        <!--the password-->
+        <div class="me">
+            <label for="password">Password</label>
+             <br>
+             <input type="password" id="password" name="password" size="30" required>
+        </div>
+
+        <!--forget password-->
+        <button class="you">Forget password</button>
+
+        <!--submit-->
+        <button>Log In</button>
+
+
+    </form>
+
+
+</div>
+
+    </body>
+</html>
